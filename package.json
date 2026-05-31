@@ -1,0 +1,12 @@
+{
+  "name": "bytbank",
+  "version": "1.0.0",
+  "description": "Projeto do bytbank",
+  "license": "ISC",
+  "author": "Sdx",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
