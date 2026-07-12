@@ -3,7 +3,7 @@ export class Cliente{
     _cpf;
 
     get cpf(){
-       return this.cpf;
+       return this._cpf;
     }
 
     constructor(nome, cpf){
